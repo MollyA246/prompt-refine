@@ -1,5 +1,4 @@
-# main.py
-# Type groq to use Groq OR type hf to use Hugging Face:
+
 from groq import generate_response
 # from hf import generate_response
 
